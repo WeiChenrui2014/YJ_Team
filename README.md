@@ -7,14 +7,15 @@
 > - **OJ**名：**YJ Team Online Judge**（简称**YJOJ**）
 > - **OI**名：**YJOI**
 > - **ICPC/CCPC**名：**YJCPC**
-> - 网站目前坐标：**CNZJSX**
+> - 网站目前坐标：**浙江**
+> - 网站目前网址：**<https://cppoj.xjstech.cn/>**
 > - 网站目前状态：正常运行
 > - 站长：[**WeiChenrui**](https://cppoj.xjstech.cn/blog/3/6af01569733ba5a3e4d0c986)
 > - 大管理：**jcx106**
 > - 开发者：**Nexus_gzh**
 > ### 数据统计
 > - 说明：为服务器考虑，经试验过后，我们的**网站访问量**（即后两项）采用根据其他准确数据计算的手段。
-> - 网站已运行 **$488$** 天。
+> - 网站已运行 **$489$** 天。
 > - 主页总访问![](https://w.saobby.com/w/5bzc809p)次。
 > - 主页总访客![](https://w.saobby.com/w/i844vycr)个。
 > - 网站日访问量估测：**$1.8 \times 10^{4}$** 次。
