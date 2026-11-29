@@ -80,23 +80,23 @@ int main(){
 */
 }
 void setcolor(){
-	cout<<"0.ºÚ\n";
-	cout<<"1.À¶\n";
-	cout<<"2.ÂÌ\n";
-	cout<<"3.Ç³ÂÌ\n";
-	cout<<"4.ºì\n";
-	cout<<"5.×Ï\n";
-	cout<<"6.»Æ\n";
-	cout<<"7.°×\n";
-	cout<<"8.»Ò\n";
-	cout<<"9.µ­À¶\n";
-	cout<<"A.µ­ÂÌ\n";
-	cout<<"B.µ­Ç³ÂÌ\n";
-	cout<<"C.µ­ºì\n";
-	cout<<"D.µ­×Ï\n";
-	cout<<"E.µ­»Æ\n";
-	cout<<"F.ÁÁ°×\n";
-	cout<<"\n\nÇëÑ¡ÔñÄúµÄ±³¾°É«ºÍÇ°¾°É«¡££¨²¿·ÖÑÕÉ«ÔÝÊ±²»Ö§³Ö£©\n";
+	cout<<"0.é»‘\n";
+	cout<<"1.è“\n";
+	cout<<"2.ç»¿\n";
+	cout<<"3.æµ…ç»¿\n";
+	cout<<"4.çº¢\n";
+	cout<<"5.ç´«\n";
+	cout<<"6.é»„\n";
+	cout<<"7.ç™½\n";
+	cout<<"8.ç°\n";
+	cout<<"9.æ·¡è“\n";
+	cout<<"A.æ·¡ç»¿\n";
+	cout<<"B.æ·¡æµ…ç»¿\n";
+	cout<<"C.æ·¡çº¢\n";
+	cout<<"D.æ·¡ç´«\n";
+	cout<<"E.æ·¡é»„\n";
+	cout<<"F.äº®ç™½\n";
+	cout<<"\n\nè¯·é€‰æ‹©æ‚¨çš„èƒŒæ™¯è‰²å’Œå‰æ™¯è‰²ã€‚ï¼ˆéƒ¨åˆ†é¢œè‰²æš‚æ—¶ä¸æ”¯æŒï¼‰\n";
 	char bj,qj;
 	cin>>bj>>qj;
 	if(bj=='0'&&qj=='0')system("color 00");
@@ -358,15 +358,15 @@ void setcolor(){
 	clean;
 }
 void dashboard(){
-	cout<<"¼ÆËãÆ÷ V1.3\n";//°æ±¾¸ü¸ÄÇø
-	cout<<"YJ Team / ³öÆ·\nWeiChenrui / ÑÐ·¢\n»¶Ó­·ÃÎÊÎÒÃÇµÄOJ£ºhttps://cppoj.xjstech.cn\n¸ÐÐ»ÄúÊ¹ÓÃÎÒÃÇµÄ¼ÆËãÆ÷¡£\n\n";
+	cout<<"è®¡ç®—å™¨ V1.3\n";//ç‰ˆæœ¬æ›´æ”¹åŒº
+	cout<<"YJ Team / å‡ºå“\nWeiChenrui / ç ”å‘\næ¬¢è¿Žè®¿é—®æˆ‘ä»¬çš„OJï¼šhttps://cppoj.xjstech.cn\næ„Ÿè°¢æ‚¨ä½¿ç”¨æˆ‘ä»¬çš„è®¡ç®—å™¨ã€‚\n\n";
 	stop;clean;
 	while(1){
-		cout<<"²Ù×÷£º\n";
-		cout<<"-1.¸ü¸ÄÑÕÉ«\n";
-		cout<<"0.ÍË³ö\n";
-		cout<<"1.ÖÊÒòÊý·Ö½â£¨0 < Òª·Ö½âµÄÕûÊý < 10^18£©\n";
-		cout<<"2.sortÅÅÐò£¨ÊýµÄ¸öÊý < 1000000£©\n";
+		cout<<"æ“ä½œï¼š\n";
+		cout<<"-1.æ›´æ”¹é¢œè‰²\n";
+		cout<<"0.é€€å‡º\n";
+		cout<<"1.è´¨å› æ•°åˆ†è§£ï¼ˆ0 < è¦åˆ†è§£çš„æ•´æ•° < 10^18ï¼‰\n";
+		cout<<"2.sortæŽ’åºï¼ˆæ•°çš„ä¸ªæ•° < 1000000ï¼‰\n";
 		ll op;cin>>op;clean;
 		if(op==-1)setcolor();
 		else if(op==0)exit(0);
@@ -391,4 +391,3 @@ int main(){
 	dashboard();
 	return 0;
 }
-
