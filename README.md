@@ -2,23 +2,24 @@
 > ```
 > 「YJ Team」
 > ```
+> 最后更新于**2026-12-01 21:48**。
 > ### 基础信息
 > - 网站名：**YJ Team**（浙江研究科技）
 > - **OJ**名：**YJ Team Online Judge**（简称**YJOJ**）
 > - **OI**名：**YJOI**
 > - **ICPC/CCPC**名：**YJCPC**
-> - 网站目前坐标：**浙江**
-> - 网站目前网址：**<https://cppoj.xjstech.cn/>**
-> - 网站目前状态：正常运行
 > - 站长：[**WeiChenrui**](https://cppoj.xjstech.cn/blog/3/6af01569733ba5a3e4d0c986)
 > - 大管理：**jcx106**
 > - 开发者：**Nexus_gzh**
 > ### 数据统计
 > - 说明：为服务器考虑，经试验过后，我们的**网站访问量**（即后两项）采用根据其他准确数据计算的手段。
-> - 网站已运行 **$490$** 天。
+> - 网站状态：正常运行
+> - 主网址：**<https://cppoj.xjstech.cn/>**
+> - 网站坐标：**浙江**
+> - 网站已运行 **$491$** 天。
 > - 主页总访问![](https://w.saobby.com/w/5bzc809p)次。
 > - 主页总访客![](https://w.saobby.com/w/i844vycr)个。
-> - 网站日访问量估测：**$1.8 \times 10^{4}$** 次。
+> - 网站日访问量估测：**$1.7 \times 10^{4}$** 次。
 > - 网站总访问量估测：**$3.5 \times 10^{6}$** 次。
 > ### 推荐分站
 > - [**「YJOJ」GitHub Repository（运行中）**](https://github.com/WeiChenrui2014/YJ_Team)
@@ -30,8 +31,8 @@
 > - [**「YJOJ」ACGO Team（运行中）**](https://www.acgo.cn/team/1953067293118689280)
 > - [**「YJOJ」CodeForces Team（运行中）**](https://codeforces.com/team/239988)
 > ### 其他分站
-> - [**「YJ Oauth」（运行中）**](https://cppoj.xjstech.cn/announce/6ad41d5af88f5ce04ef37d80)
-> - [**「YJOJ」Chatroom（运行中）**](https://4mgqqv5fw4g02.doubaoapps.com/app/app_17j19qz8nnv/chat)
+> - [**「YJ Oauth」（运行中）**](https://cppoj.jstech.cn/announce/6ad41d5af88f5ce04ef37d80)
+> - [**「YanJiu Planet」（运行中）**](https://4mgqqv5fw4g02.doubaoapps.com/app/app_17j19qz8nnv/chat)
 > - [**「YJOI」Luogu Team**](https://www.luogu.com.cn/team/132204)
 > - [**「YJOI」Luogu 过渡 Team**](https://www.luogu.com.cn/team/141608)
 > - [「YJOJ」LMTOJ Team（已关闭）](https://lmtoj.cn/team/11)
