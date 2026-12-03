@@ -2,7 +2,7 @@
 > ```
 > 「YJ Team」
 > ```
-> 最后更新于**2026-12-01 21:48**。
+> 最后更新于**2026-12-03 17:51**。
 > ### 基础信息
 > - 网站名：**YJ Team**（浙江研究科技）
 > - **OJ**名：**YJ Team Online Judge**（简称**YJOJ**）
@@ -16,7 +16,7 @@
 > - 网站状态：正常运行
 > - 主网址：**<https://cppoj.xjstech.cn/>**
 > - 网站坐标：**浙江**
-> - 网站已运行 **$491$** 天。
+> - 网站已运行 **$493$** 天。
 > - 主页总访问![](https://w.saobby.com/w/5bzc809p)次。
 > - 主页总访客![](https://w.saobby.com/w/i844vycr)个。
 > - 网站日访问量估测：**$1.7 \times 10^{4}$** 次。
@@ -33,8 +33,8 @@
 > ### 其他分站
 > - [**「YJ Oauth」（运行中）**](https://cppoj.jstech.cn/announce/6ad41d5af88f5ce04ef37d80)
 > - [**「YanJiu Planet」（运行中）**](https://4mgqqv5fw4g02.doubaoapps.com/app/app_17j19qz8nnv/chat)
-> - [**「YJOI」Luogu Team**](https://www.luogu.com.cn/team/132204)
-> - [**「YJOI」Luogu 过渡 Team**](https://www.luogu.com.cn/team/141608)
+> - [**「YJOI」Luogu Team（运行中）**](https://www.luogu.com.cn/team/132204)
+> - [**「YJOI」Luogu 过渡 Team（运行中）**](https://www.luogu.com.cn/team/141608)
 > - [「YJOJ」LMTOJ Team（已关闭）](https://lmtoj.cn/team/11)
 > - [「YJOJ」NLNOJ Team（运行中）](https://nlnoj.gr3yph4ntom.cn/teams/73)
 > - [「YJOJ」TailChat Group（运行中）](https://nightly.paw.msgbyte.com/main/group/6ae5a13df1d2a82527725392/6ae5a2f9f1d2a825277260be)
